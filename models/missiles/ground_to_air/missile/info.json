@@ -1,0 +1,10 @@
+{
+    "name": "Missile",
+    "unit": "meters",
+    "dimensions": {
+        "length": 6.0,
+        "width": 0.4,
+        "height": 0.4
+    },
+    "scale": 1.0
+}
